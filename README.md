@@ -1,15 +1,18 @@
-## Hi there 👋
+## Hi there 👋, I'm Imane Azzamok!
 
-My name is Imane, and I'm an AI & Machine Learning engineering student passionate about applying Computer Vision, Generative AI, and IoT to solve real-world problems.
+I'm an **Artificial Intelligence Engineer** specialized in **Computer Vision and Deep Learning**, passionate about building intelligent systems that bridge AI research and real-world applications.
 
- - 🔭 I’m currently working on AI-driven projects involving computer vision, image processing, and embedded intelligent systems.
- - 🌱 I’m currently learning more about Generative AI, Large Language Models (LLMs), and advanced computer vision algorithms.
- - 🤝 I’m looking to collaborate on AI, IoT, and robotics projects where innovation meets impact.
- - 💬 I enjoy exploring topics in Computer Vision, Robotics, and Autonomous Systems.
- - 📫 Feel free to reach out via:
+- 🔭 **Currently working on:** Computer Vision and Deep Learning projects, with a focus on object detection, image processing, and embedded AI.
+- 🌱 **Currently exploring:** Advanced Computer Vision, Object Tracking, Model Optimization, and MLOps to build efficient, deployable AI solutions.
+- 🛠️ **Technical interests:** Computer Vision, Deep Learning, Embedded Systems, Robotics, and Edge AI.
+- 🤝 **Open to collaborating on:** AI-driven projects involving Computer Vision, intelligent automation, IoT, and robotics.
+- 💡 **My goal:** Transform innovative AI ideas into practical solutions that solve real-world challenges.
 
-   - Email: azzamokimane03@gmail.com
-   - LinkedIn:https://www.linkedin.com/in/imane-azzamok-9826ba251/
-   
- — I’m always open to discussing exciting AI projects and research ideas that have a meaningful impact on humanity!
+### 📫 Let's Connect!
 
+- **Email:** [azzamokimane03@gmail.com](mailto:azzamokimane03@gmail.com)
+- **LinkedIn:** [Imane Azzamok](https://www.linkedin.com/in/imane-azzamok-9826ba251/)
+
+---
+
+*Always curious, continuously learning, and passionate about building technology that makes a difference.*
